@@ -1,0 +1,4 @@
+AWS_SECRET_ACCESS_KEY=FAKE1234567890KEY
+ SECRET_KEY=my_fake_secret
+ api_key=FAKEAPIKEY123 
+password=NotARealPassword
